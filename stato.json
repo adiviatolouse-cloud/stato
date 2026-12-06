@@ -1,12 +1,12 @@
 {
  "versione": 1,
  "indirizzo": "https://adigela.it",
- "controllato": "2026-12-06T12:37:51.548Z",
+ "controllato": "2026-12-06T20:55:42.462Z",
  "stato": "ok",
- "dettaglio": "Ha risposto in 0,6 secondi.",
- "ms": 649,
+ "dettaglio": "Ha risposto in 0,7 secondi.",
+ "ms": 694,
  "daQuando": "2026-11-13T21:28:39.690Z",
- "ultimaBene": "2026-12-06T12:37:51.548Z",
+ "ultimaBene": "2026-12-06T20:55:42.462Z",
  "ricordo": {
   "titolo": "Chiesa Cristiana Evangelica ADI Gela",
   "titoloBreve": "Chiesa Cristiana Evangelica ADI Gela",
@@ -71,16 +71,16 @@
    "diretta": "https://www.youtube.com/channel/UCQtq1nEKDXHNEKeno17YBrw/live"
   },
   "aggiornatoYoutube": "2026-12-05T22:46:02.992Z",
-  "aggiornato": "2026-12-06T12:37:51.548Z"
+  "aggiornato": "2026-12-06T20:55:42.462Z"
  },
  "storia": [
-  [1796404160, "o", 599],
   [1796428534, "o", 696],
   [1796455134, "o", 752],
   [1796488055, "o", 524],
   [1796510762, "o", 532],
   [1796528024, "o", 793],
-  [1796560671, "o", 649]
+  [1796560671, "o", 649],
+  [1796590542, "o", 694]
  ],
- "salvato": "2026-12-06T12:37:51.548Z"
+ "salvato": "2026-12-06T20:55:42.462Z"
 }
